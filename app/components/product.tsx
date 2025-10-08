@@ -1,7 +1,7 @@
 import React from 'react'
 import AddToCart from './addtocart'
 
-const ProductCard = () => {
+function ProductCard() {
   return (
     <div>
         <AddToCart></AddToCart>

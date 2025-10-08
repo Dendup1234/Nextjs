@@ -1,7 +1,9 @@
+// To indicate to run on the client side
 'use client';
+
 import React from 'react'
 
-const AddToCart = () => {
+function AddToCart() {
   return (
     <div>
         <button onClick={(e)=>  console.log('Hello wolrd')}>Add to cart</button>
